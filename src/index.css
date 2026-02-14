@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface-950 text-white font-sans antialiased;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-surface-900;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-600 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-xrp-dark;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-xrp-light to-xrp-dark;
+}
+
+/* Glow effect for CTAs */
+.glow-border {
+  box-shadow: 0 0 20px rgba(0, 165, 223, 0.3), 0 0 40px rgba(0, 133, 192, 0.2);
+}
